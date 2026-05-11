@@ -1,0 +1,5483 @@
+[
+  {
+    "year": "1980",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 2.9525767954545454,
+    "std": 2.055324659090909
+  },
+  {
+    "year": "1980",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.06140090625,
+    "std": 0.04013146875
+  },
+  {
+    "year": "1980",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 1.693548,
+    "std": 1.03767575
+  },
+  {
+    "year": "1980",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.03985276851851852,
+    "std": 0.01997326851851852
+  },
+  {
+    "year": "1980",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.923956,
+    "std": 1.0692906666666666
+  },
+  {
+    "year": "1980",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.0530175,
+    "std": 0.025753321428571428
+  },
+  {
+    "year": "1980",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 3.7942894999999996,
+    "std": 2.28865825
+  },
+  {
+    "year": "1980",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.06865225,
+    "std": 0.020808
+  },
+  {
+    "year": "1980",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.5276061111111111,
+    "std": 0.5626309444444444
+  },
+  {
+    "year": "1980",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.04852591071428571,
+    "std": 0.029783482142857143
+  },
+  {
+    "year": "1980",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 1.33941485,
+    "std": 0.99201195
+  },
+  {
+    "year": "1980",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.060177133333333334,
+    "std": 0.02898885
+  },
+  {
+    "year": "1981",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 2.199132388888889,
+    "std": 2.00505775
+  },
+  {
+    "year": "1981",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.05916252272727273,
+    "std": 0.03833340909090909
+  },
+  {
+    "year": "1981",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 1.47298615,
+    "std": 1.1158391
+  },
+  {
+    "year": "1981",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.03856809259259259,
+    "std": 0.017997064814814816
+  },
+  {
+    "year": "1981",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 1.1125766000000001,
+    "std": 1.2237385
+  },
+  {
+    "year": "1981",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.0455675,
+    "std": 0.024128392857142855
+  },
+  {
+    "year": "1981",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 2.448173,
+    "std": 1.9454835
+  },
+  {
+    "year": "1981",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.057536250000000004,
+    "std": 0.01575316666666667
+  },
+  {
+    "year": "1981",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.58187025,
+    "std": 0.6457085
+  },
+  {
+    "year": "1981",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.046527733333333335,
+    "std": 0.024878983333333334
+  },
+  {
+    "year": "1981",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 1.53777278125,
+    "std": 1.099590375
+  },
+  {
+    "year": "1981",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.0502888125,
+    "std": 0.0241745625
+  },
+  {
+    "year": "1982",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 2.0475109210526314,
+    "std": 1.6884485789473684
+  },
+  {
+    "year": "1982",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.05250808695652174,
+    "std": 0.035946793478260866
+  },
+  {
+    "year": "1982",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 1.2866276818181819,
+    "std": 0.9530069999999999
+  },
+  {
+    "year": "1982",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.042002880000000006,
+    "std": 0.01795684
+  },
+  {
+    "year": "1982",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 1.1091583,
+    "std": 0.9793346999999999
+  },
+  {
+    "year": "1982",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.04820192857142857,
+    "std": 0.022671107142857142
+  },
+  {
+    "year": "1982",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 2.082113833333333,
+    "std": 1.6536064999999998
+  },
+  {
+    "year": "1982",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.05653708333333333,
+    "std": 0.01573125
+  },
+  {
+    "year": "1982",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.7832219166666666,
+    "std": 0.8301465
+  },
+  {
+    "year": "1982",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.04496301666666667,
+    "std": 0.026169916666666668
+  },
+  {
+    "year": "1982",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 1.3842929722222221,
+    "std": 0.9590379166666667
+  },
+  {
+    "year": "1982",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.05340375000000001,
+    "std": 0.023399285714285713
+  },
+  {
+    "year": "1983",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 1.842950605263158,
+    "std": 1.603533947368421
+  },
+  {
+    "year": "1983",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.05861246428571429,
+    "std": 0.04101185714285714
+  },
+  {
+    "year": "1983",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 1.4331125625,
+    "std": 1.1030510625
+  },
+  {
+    "year": "1983",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.04625748913043479,
+    "std": 0.02197213043478261
+  },
+  {
+    "year": "1983",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.7520306999999999,
+    "std": 0.8240292
+  },
+  {
+    "year": "1983",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.04606632142857143,
+    "std": 0.021176785714285714
+  },
+  {
+    "year": "1983",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 2.4481995,
+    "std": 1.791135625
+  },
+  {
+    "year": "1983",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.0521395,
+    "std": 0.016890166666666668
+  },
+  {
+    "year": "1983",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 1.0611975,
+    "std": 0.9334107857142857
+  },
+  {
+    "year": "1983",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.04454635,
+    "std": 0.023186369999999998
+  },
+  {
+    "year": "1983",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 1.376238588235294,
+    "std": 0.9329839705882352
+  },
+  {
+    "year": "1983",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.059085232142857144,
+    "std": 0.02806207142857143
+  },
+  {
+    "year": "1984",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 1.8680683947368422,
+    "std": 1.576545
+  },
+  {
+    "year": "1984",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.05957228571428571,
+    "std": 0.036402642857142856
+  },
+  {
+    "year": "1984",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 1.3560959444444445,
+    "std": 0.9859363333333333
+  },
+  {
+    "year": "1984",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.043134880434782606,
+    "std": 0.01937454347826087
+  },
+  {
+    "year": "1984",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.8535708333333333,
+    "std": 1.074273
+  },
+  {
+    "year": "1984",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.0510645,
+    "std": 0.02409675
+  },
+  {
+    "year": "1984",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 2.1061246666666666,
+    "std": 1.5023548333333334
+  },
+  {
+    "year": "1984",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.05615041666666667,
+    "std": 0.016026750000000003
+  },
+  {
+    "year": "1984",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 1.132158625,
+    "std": 0.851388375
+  },
+  {
+    "year": "1984",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.04416180555555556,
+    "std": 0.022404597222222225
+  },
+  {
+    "year": "1984",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 1.4799481333333333,
+    "std": 1.0595828
+  },
+  {
+    "year": "1984",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.05254442857142857,
+    "std": 0.023416857142857146
+  },
+  {
+    "year": "1985",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 1.932330138888889,
+    "std": 1.683025638888889
+  },
+  {
+    "year": "1985",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.05810375,
+    "std": 0.03689130681818182
+  },
+  {
+    "year": "1985",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 1.23505635,
+    "std": 0.87560585
+  },
+  {
+    "year": "1985",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.04355790384615384,
+    "std": 0.016558865384615384
+  },
+  {
+    "year": "1985",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 1.0187141,
+    "std": 0.9290233000000001
+  },
+  {
+    "year": "1985",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.058009541666666664,
+    "std": 0.025853791666666667
+  },
+  {
+    "year": "1985",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 2.2887533333333336,
+    "std": 1.5517296666666667
+  },
+  {
+    "year": "1985",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.057656874999999996,
+    "std": 0.02041925
+  },
+  {
+    "year": "1985",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 1.0336361250000001,
+    "std": 0.8187012499999999
+  },
+  {
+    "year": "1985",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.045726823529411764,
+    "std": 0.025568264705882353
+  },
+  {
+    "year": "1985",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 1.3379336333333331,
+    "std": 0.9026277
+  },
+  {
+    "year": "1985",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.057797714285714286,
+    "std": 0.023818089285714283
+  },
+  {
+    "year": "1986",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 1.8276704705882354,
+    "std": 1.575324294117647
+  },
+  {
+    "year": "1986",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.05903441666666667,
+    "std": 0.03483227380952381
+  },
+  {
+    "year": "1986",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 1.182264090909091,
+    "std": 0.8785180454545455
+  },
+  {
+    "year": "1986",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.04036701136363636,
+    "std": 0.017337125000000002
+  },
+  {
+    "year": "1986",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.9301934,
+    "std": 0.9551831999999999
+  },
+  {
+    "year": "1986",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.05623820833333334,
+    "std": 0.025807958333333336
+  },
+  {
+    "year": "1986",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 2.2776638333333334,
+    "std": 1.827552
+  },
+  {
+    "year": "1986",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.05800325,
+    "std": 0.017539
+  },
+  {
+    "year": "1986",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.9939190999999999,
+    "std": 0.8196581999999999
+  },
+  {
+    "year": "1986",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.04355471875,
+    "std": 0.023615921875
+  },
+  {
+    "year": "1986",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 1.240058653846154,
+    "std": 0.8627854230769232
+  },
+  {
+    "year": "1986",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.053101607142857145,
+    "std": 0.02326807142857143
+  },
+  {
+    "year": "1987",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 1.6852500294117647,
+    "std": 1.527938117647059
+  },
+  {
+    "year": "1987",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.055395404761904764,
+    "std": 0.0319555119047619
+  },
+  {
+    "year": "1987",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 1.0994382222222223,
+    "std": 0.8055982777777778
+  },
+  {
+    "year": "1987",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.04538225,
+    "std": 0.021085102272727273
+  },
+  {
+    "year": "1987",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.8969886,
+    "std": 0.8751746
+  },
+  {
+    "year": "1987",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.056099333333333334,
+    "std": 0.025668791666666666
+  },
+  {
+    "year": "1987",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 2.0134823333333336,
+    "std": 1.4853531666666668
+  },
+  {
+    "year": "1987",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.05694075,
+    "std": 0.01247
+  },
+  {
+    "year": "1987",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 1.0823933000000001,
+    "std": 0.8803993
+  },
+  {
+    "year": "1987",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.04534791071428572,
+    "std": 0.02375755357142857
+  },
+  {
+    "year": "1987",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.0450305,
+    "std": 0.00739975
+  },
+  {
+    "year": "1987",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 1.3201862,
+    "std": 0.8851337333333333
+  },
+  {
+    "year": "1987",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.05520630357142857,
+    "std": 0.026409035714285715
+  },
+  {
+    "year": "1988",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 1.6774417857142858,
+    "std": 1.6681842857142857
+  },
+  {
+    "year": "1988",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.058075837500000005,
+    "std": 0.0312309875
+  },
+  {
+    "year": "1988",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.9777251923076923,
+    "std": 0.7096191153846154
+  },
+  {
+    "year": "1988",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.05076740625,
+    "std": 0.023926739583333332
+  },
+  {
+    "year": "1988",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.8229077,
+    "std": 0.8775961999999999
+  },
+  {
+    "year": "1988",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.060294650000000005,
+    "std": 0.026607950000000002
+  },
+  {
+    "year": "1988",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 1.6853455,
+    "std": 1.2758305
+  },
+  {
+    "year": "1988",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.061454125,
+    "std": 0.015711375
+  },
+  {
+    "year": "1988",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.9026871,
+    "std": 0.7573048
+  },
+  {
+    "year": "1988",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.04640911666666667,
+    "std": 0.024449349999999998
+  },
+  {
+    "year": "1988",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.04754175,
+    "std": 0.009808250000000001
+  },
+  {
+    "year": "1988",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 15.402661,
+    "std": 17.019259
+  },
+  {
+    "year": "1988",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 1.1491176153846152,
+    "std": 0.7971300769230769
+  },
+  {
+    "year": "1988",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.057195696428571426,
+    "std": 0.031778964285714285
+  },
+  {
+    "year": "1989",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 1.7207129210526315,
+    "std": 1.6362956842105263
+  },
+  {
+    "year": "1989",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.05645527173913043,
+    "std": 0.031788478260869564
+  },
+  {
+    "year": "1989",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 1.0032919642857143,
+    "std": 0.6644489642857143
+  },
+  {
+    "year": "1989",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.04675331481481481,
+    "std": 0.016636805555555554
+  },
+  {
+    "year": "1989",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.8561654000000001,
+    "std": 1.0198263
+  },
+  {
+    "year": "1989",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.05581699999999999,
+    "std": 0.02289315
+  },
+  {
+    "year": "1989",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 1.5991005,
+    "std": 1.384673
+  },
+  {
+    "year": "1989",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.055513375000000004,
+    "std": 0.013183625000000001
+  },
+  {
+    "year": "1989",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.8488462999999999,
+    "std": 0.6488181
+  },
+  {
+    "year": "1989",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.03968553846153847,
+    "std": 0.02430125
+  },
+  {
+    "year": "1989",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.0453415,
+    "std": 0.0106985
+  },
+  {
+    "year": "1989",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 9.850736,
+    "std": 8.840853
+  },
+  {
+    "year": "1989",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 1.1456107500000001,
+    "std": 0.8152265
+  },
+  {
+    "year": "1989",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.05120196428571428,
+    "std": 0.022474285714285714
+  },
+  {
+    "year": "1990",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 1.498576119047619,
+    "std": 1.3839345476190477
+  },
+  {
+    "year": "1990",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.04940648958333333,
+    "std": 0.026171677083333334
+  },
+  {
+    "year": "1990",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.8367626428571429,
+    "std": 0.5724756071428571
+  },
+  {
+    "year": "1990",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.04261187037037037,
+    "std": 0.015346962962962963
+  },
+  {
+    "year": "1990",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.8860552,
+    "std": 1.0016251999999999
+  },
+  {
+    "year": "1990",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.056313499999999996,
+    "std": 0.0222837
+  },
+  {
+    "year": "1990",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 1.339301,
+    "std": 1.1029915
+  },
+  {
+    "year": "1990",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.051675874999999996,
+    "std": 0.012426625
+  },
+  {
+    "year": "1990",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.9526378,
+    "std": 0.8206673
+  },
+  {
+    "year": "1990",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.042267900000000004,
+    "std": 0.02427598333333333
+  },
+  {
+    "year": "1990",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.036347000000000004,
+    "std": 0.00862775
+  },
+  {
+    "year": "1990",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 10.552174,
+    "std": 10.08639
+  },
+  {
+    "year": "1990",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.990251375,
+    "std": 0.7301398333333333
+  },
+  {
+    "year": "1990",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.05003946153846154,
+    "std": 0.02217296153846154
+  },
+  {
+    "year": "1991",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 1.601547638888889,
+    "std": 1.4403686666666666
+  },
+  {
+    "year": "1991",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.05104557954545454,
+    "std": 0.028516125
+  },
+  {
+    "year": "1991",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.8175148181818183,
+    "std": 0.5698973636363637
+  },
+  {
+    "year": "1991",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.04630511206896552,
+    "std": 0.018947922413793103
+  },
+  {
+    "year": "1991",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.8318534,
+    "std": 0.8586398
+  },
+  {
+    "year": "1991",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.05542715,
+    "std": 0.026625799999999998
+  },
+  {
+    "year": "1991",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 1.449973,
+    "std": 1.29909525
+  },
+  {
+    "year": "1991",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.055779625,
+    "std": 0.01358075
+  },
+  {
+    "year": "1991",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 1.1914822,
+    "std": 0.6780437
+  },
+  {
+    "year": "1991",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.03950415384615384,
+    "std": 0.022075423076923076
+  },
+  {
+    "year": "1991",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.044455,
+    "std": 0.00601375
+  },
+  {
+    "year": "1991",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 9.930951,
+    "std": 7.280203
+  },
+  {
+    "year": "1991",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.9405305833333334,
+    "std": 0.6825247916666667
+  },
+  {
+    "year": "1991",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.05611101923076923,
+    "std": 0.023777865384615383
+  },
+  {
+    "year": "1992",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 1.5753903055555556,
+    "std": 1.3048131944444445
+  },
+  {
+    "year": "1992",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.05012119047619048,
+    "std": 0.030046869047619048
+  },
+  {
+    "year": "1992",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.9056307499999999,
+    "std": 0.6307498500000001
+  },
+  {
+    "year": "1992",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.03824507407407407,
+    "std": 0.015564175925925926
+  },
+  {
+    "year": "1992",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.7461677,
+    "std": 0.6830914
+  },
+  {
+    "year": "1992",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.054050799999999996,
+    "std": 0.0273791
+  },
+  {
+    "year": "1992",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 1.31019125,
+    "std": 1.16813975
+  },
+  {
+    "year": "1992",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.053440125,
+    "std": 0.011640875
+  },
+  {
+    "year": "1992",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 1.2943236,
+    "std": 0.7197087
+  },
+  {
+    "year": "1992",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.039027730769230766,
+    "std": 0.02111328846153846
+  },
+  {
+    "year": "1992",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.04428775,
+    "std": 0.00785825
+  },
+  {
+    "year": "1992",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 8.25977,
+    "std": 6.452228
+  },
+  {
+    "year": "1992",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.9514325833333334,
+    "std": 0.6234507916666666
+  },
+  {
+    "year": "1992",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.046951903846153845,
+    "std": 0.02004448076923077
+  },
+  {
+    "year": "1993",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 1.4434584722222223,
+    "std": 1.1879632500000001
+  },
+  {
+    "year": "1993",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.047244675,
+    "std": 0.026821725
+  },
+  {
+    "year": "1993",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.8972077777777778,
+    "std": 0.6136513333333333
+  },
+  {
+    "year": "1993",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.03804624107142857,
+    "std": 0.013971544642857143
+  },
+  {
+    "year": "1993",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.9847622500000001,
+    "std": 0.94028825
+  },
+  {
+    "year": "1993",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.0532585,
+    "std": 0.02495735
+  },
+  {
+    "year": "1993",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 1.4726611666666667,
+    "std": 1.0438218333333333
+  },
+  {
+    "year": "1993",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.051702125,
+    "std": 0.01199475
+  },
+  {
+    "year": "1993",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 1.3304822,
+    "std": 0.7393158
+  },
+  {
+    "year": "1993",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.03805184615384615,
+    "std": 0.020683980769230767
+  },
+  {
+    "year": "1993",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.04373,
+    "std": 0.005893499999999999
+  },
+  {
+    "year": "1993",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 6.795501,
+    "std": 5.826702
+  },
+  {
+    "year": "1993",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.8915500000000001,
+    "std": 0.6011096666666667
+  },
+  {
+    "year": "1993",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.05213575,
+    "std": 0.024055
+  },
+  {
+    "year": "1994",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 1.5407782222222222,
+    "std": 1.2111744444444446
+  },
+  {
+    "year": "1994",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.04735906578947369,
+    "std": 0.02672517105263158
+  },
+  {
+    "year": "1994",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.9255959444444445,
+    "std": 0.6336748888888889
+  },
+  {
+    "year": "1994",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.04158896551724138,
+    "std": 0.015357413793103448
+  },
+  {
+    "year": "1994",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.9082725833333334,
+    "std": 0.7824991666666666
+  },
+  {
+    "year": "1994",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.0498859,
+    "std": 0.02526145
+  },
+  {
+    "year": "1994",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 1.6135181250000001,
+    "std": 1.202946625
+  },
+  {
+    "year": "1994",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.0590015,
+    "std": 0.0123366875
+  },
+  {
+    "year": "1994",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.911041875,
+    "std": 0.601073125
+  },
+  {
+    "year": "1994",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.040974134615384614,
+    "std": 0.021418384615384613
+  },
+  {
+    "year": "1994",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.048876,
+    "std": 0.0071525
+  },
+  {
+    "year": "1994",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 8.243805,
+    "std": 7.500046
+  },
+  {
+    "year": "1994",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.9050640909090909,
+    "std": 0.5995467272727273
+  },
+  {
+    "year": "1994",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.05051951666666667,
+    "std": 0.020015799999999997
+  },
+  {
+    "year": "1995",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 1.373732138888889,
+    "std": 1.1024663333333333
+  },
+  {
+    "year": "1995",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.048910075,
+    "std": 0.0241704125
+  },
+  {
+    "year": "1995",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.8630079500000001,
+    "std": 0.5060941999999999
+  },
+  {
+    "year": "1995",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.0454764,
+    "std": 0.019100966666666667
+  },
+  {
+    "year": "1995",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.8349428,
+    "std": 0.7606396
+  },
+  {
+    "year": "1995",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.05173108333333334,
+    "std": 0.024550666666666665
+  },
+  {
+    "year": "1995",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 1.3660388333333333,
+    "std": 0.9601283333333334
+  },
+  {
+    "year": "1995",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.055911666666666665,
+    "std": 0.011541999999999998
+  },
+  {
+    "year": "1995",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.7913361,
+    "std": 0.5544758
+  },
+  {
+    "year": "1995",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.04436642857142857,
+    "std": 0.025460678571428568
+  },
+  {
+    "year": "1995",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.047846,
+    "std": 0.00643925
+  },
+  {
+    "year": "1995",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 7.260905,
+    "std": 5.128377
+  },
+  {
+    "year": "1995",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.8433171666666667,
+    "std": 0.553759625
+  },
+  {
+    "year": "1995",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.05271803571428572,
+    "std": 0.02134703571428571
+  },
+  {
+    "year": "1996",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 1.2516668333333334,
+    "std": 1.023843388888889
+  },
+  {
+    "year": "1996",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.04257432894736842,
+    "std": 0.022475552631578948
+  },
+  {
+    "year": "1996",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.7719148181818182,
+    "std": 0.44712554545454547
+  },
+  {
+    "year": "1996",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.040947449999999996,
+    "std": 0.01628775
+  },
+  {
+    "year": "1996",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.7434693,
+    "std": 0.6226689000000001
+  },
+  {
+    "year": "1996",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.05652879166666667,
+    "std": 0.026178041666666665
+  },
+  {
+    "year": "1996",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 1.2559767499999999,
+    "std": 0.990044
+  },
+  {
+    "year": "1996",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.060967749999999994,
+    "std": 0.013707083333333333
+  },
+  {
+    "year": "1996",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.8312412,
+    "std": 0.5527623
+  },
+  {
+    "year": "1996",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.03912648333333334,
+    "std": 0.0190326
+  },
+  {
+    "year": "1996",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.047863625,
+    "std": 0.008005875
+  },
+  {
+    "year": "1996",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 8.946261499999999,
+    "std": 7.101117
+  },
+  {
+    "year": "1996",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.8328209166666666,
+    "std": 0.5144943750000001
+  },
+  {
+    "year": "1996",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.04933608928571429,
+    "std": 0.019256839285714287
+  },
+  {
+    "year": "1997",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 1.2005632647058824,
+    "std": 0.9873682941176469
+  },
+  {
+    "year": "1997",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.040585444444444445,
+    "std": 0.01908015277777778
+  },
+  {
+    "year": "1997",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.80314695,
+    "std": 0.44616435
+  },
+  {
+    "year": "1997",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.04190162931034483,
+    "std": 0.015998112068965516
+  },
+  {
+    "year": "1997",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.7927579,
+    "std": 0.7148802
+  },
+  {
+    "year": "1997",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.05532129166666667,
+    "std": 0.02219620833333333
+  },
+  {
+    "year": "1997",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 1.2590248333333334,
+    "std": 1.0223105
+  },
+  {
+    "year": "1997",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.0531656875,
+    "std": 0.01142575
+  },
+  {
+    "year": "1997",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.5857484000000001,
+    "std": 0.5022745
+  },
+  {
+    "year": "1997",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.04184511666666667,
+    "std": 0.023163549999999998
+  },
+  {
+    "year": "1997",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.0461625,
+    "std": 0.0070567500000000005
+  },
+  {
+    "year": "1997",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 4.214879,
+    "std": 2.50944
+  },
+  {
+    "year": "1997",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.7346595833333334,
+    "std": 0.43708166666666665
+  },
+  {
+    "year": "1997",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.04968542857142857,
+    "std": 0.020222267857142855
+  },
+  {
+    "year": "1998",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 1.1930197058823528,
+    "std": 0.9728834999999999
+  },
+  {
+    "year": "1998",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.04052220833333334,
+    "std": 0.020371819444444446
+  },
+  {
+    "year": "1998",
+    "metro_name": "LA",
+    "parameter": "PM10",
+    "mean": 38.904762000000005,
+    "std": 16.5560895
+  },
+  {
+    "year": "1998",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.86202775,
+    "std": 0.46727625
+  },
+  {
+    "year": "1998",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.046248333333333336,
+    "std": 0.016434924242424244
+  },
+  {
+    "year": "1998",
+    "metro_name": "Chicago",
+    "parameter": "PM10",
+    "mean": 27.816959121951218,
+    "std": 13.06948512195122
+  },
+  {
+    "year": "1998",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.7315253,
+    "std": 0.6600069000000001
+  },
+  {
+    "year": "1998",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.057003,
+    "std": 0.024031
+  },
+  {
+    "year": "1998",
+    "metro_name": "Frenso",
+    "parameter": "PM10",
+    "mean": 41.0615458,
+    "std": 24.640840400000002
+  },
+  {
+    "year": "1998",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 1.1619668333333333,
+    "std": 0.8861395
+  },
+  {
+    "year": "1998",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.06036325,
+    "std": 0.0154463125
+  },
+  {
+    "year": "1998",
+    "metro_name": "Salt_lake_city",
+    "parameter": "PM10",
+    "mean": 26.4283202,
+    "std": 14.3962946
+  },
+  {
+    "year": "1998",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.4634209,
+    "std": 0.4554207
+  },
+  {
+    "year": "1998",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.04200510416666667,
+    "std": 0.021806604166666663
+  },
+  {
+    "year": "1998",
+    "metro_name": "Houston",
+    "parameter": "PM10",
+    "mean": 28.357148727272726,
+    "std": 16.023119545454545
+  },
+  {
+    "year": "1998",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.04908925,
+    "std": 0.00755175
+  },
+  {
+    "year": "1998",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 13.0676105,
+    "std": 7.5136555000000005
+  },
+  {
+    "year": "1998",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.6704470833333334,
+    "std": 0.4235384166666667
+  },
+  {
+    "year": "1998",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.053003553571428566,
+    "std": 0.02090567857142857
+  },
+  {
+    "year": "1998",
+    "metro_name": "Pittsburgh",
+    "parameter": "PM10",
+    "mean": 24.070899636363638,
+    "std": 13.423436363636364
+  },
+  {
+    "year": "1999",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 1.1419555,
+    "std": 0.939470294117647
+  },
+  {
+    "year": "1999",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.03831606944444445,
+    "std": 0.016897722222222224
+  },
+  {
+    "year": "1999",
+    "metro_name": "LA",
+    "parameter": "PM10",
+    "mean": 41.276653,
+    "std": 18.5566785
+  },
+  {
+    "year": "1999",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.9162673571428571,
+    "std": 0.4622205
+  },
+  {
+    "year": "1999",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.04638073484848485,
+    "std": 0.017179704545454543
+  },
+  {
+    "year": "1999",
+    "metro_name": "Chicago",
+    "parameter": "PM10",
+    "mean": 26.063969115384616,
+    "std": 14.84427673076923
+  },
+  {
+    "year": "1999",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.7859276000000001,
+    "std": 0.6925131
+  },
+  {
+    "year": "1999",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.05942733333333333,
+    "std": 0.02242741666666667
+  },
+  {
+    "year": "1999",
+    "metro_name": "Frenso",
+    "parameter": "PM10",
+    "mean": 45.7671866,
+    "std": 30.9606806
+  },
+  {
+    "year": "1999",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 1.27820175,
+    "std": 1.0011438750000001
+  },
+  {
+    "year": "1999",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.05811435,
+    "std": 0.01117695
+  },
+  {
+    "year": "1999",
+    "metro_name": "Salt_lake_city",
+    "parameter": "PM10",
+    "mean": 29.3017292,
+    "std": 16.727570800000002
+  },
+  {
+    "year": "1999",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.6547438,
+    "std": 0.5084484
+  },
+  {
+    "year": "1999",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.046802671875,
+    "std": 0.022645468749999998
+  },
+  {
+    "year": "1999",
+    "metro_name": "Houston",
+    "parameter": "PM10",
+    "mean": 25.53586809090909,
+    "std": 11.569543454545455
+  },
+  {
+    "year": "1999",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.0528555,
+    "std": 0.0079895
+  },
+  {
+    "year": "1999",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 11.7460095,
+    "std": 9.868379
+  },
+  {
+    "year": "1999",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.62873225,
+    "std": 0.44611295833333336
+  },
+  {
+    "year": "1999",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.049663500000000006,
+    "std": 0.02154594642857143
+  },
+  {
+    "year": "1999",
+    "metro_name": "Pittsburgh",
+    "parameter": "PM10",
+    "mean": 21.492561625,
+    "std": 12.01104825
+  },
+  {
+    "year": "2000",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 0.95521775,
+    "std": 0.8208718611111111
+  },
+  {
+    "year": "2000",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.039233118421052635,
+    "std": 0.019339263157894738
+  },
+  {
+    "year": "2000",
+    "metro_name": "LA",
+    "parameter": "PM10",
+    "mean": 26.055555500000004,
+    "std": 14.1506335
+  },
+  {
+    "year": "2000",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.7822482142857143,
+    "std": 0.4282252142857143
+  },
+  {
+    "year": "2000",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.04106470588235295,
+    "std": 0.013655345588235293
+  },
+  {
+    "year": "2000",
+    "metro_name": "Chicago",
+    "parameter": "PM10",
+    "mean": 27.498078928571427,
+    "std": 15.291725142857143
+  },
+  {
+    "year": "2000",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.6159922,
+    "std": 0.5650637
+  },
+  {
+    "year": "2000",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.05740341666666667,
+    "std": 0.023899708333333335
+  },
+  {
+    "year": "2000",
+    "metro_name": "Frenso",
+    "parameter": "PM10",
+    "mean": 34.18353233333333,
+    "std": 22.53670683333333
+  },
+  {
+    "year": "2000",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 1.1738445,
+    "std": 0.9610856249999999
+  },
+  {
+    "year": "2000",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.057464749999999995,
+    "std": 0.013069416666666667
+  },
+  {
+    "year": "2000",
+    "metro_name": "Salt_lake_city",
+    "parameter": "PM10",
+    "mean": 28.6805335,
+    "std": 16.8495395
+  },
+  {
+    "year": "2000",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.4398915,
+    "std": 0.3329105
+  },
+  {
+    "year": "2000",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.04123680882352941,
+    "std": 0.021949852941176472
+  },
+  {
+    "year": "2000",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.05096175,
+    "std": 0.008402
+  },
+  {
+    "year": "2000",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 14.6070055,
+    "std": 9.8076385
+  },
+  {
+    "year": "2000",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.5496635909090909,
+    "std": 0.3411547272727273
+  },
+  {
+    "year": "2000",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.04599173333333333,
+    "std": 0.019291183333333333
+  },
+  {
+    "year": "2000",
+    "metro_name": "Pittsburgh",
+    "parameter": "PM10",
+    "mean": 23.185342625,
+    "std": 13.781666625
+  },
+  {
+    "year": "2001",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 0.8826071818181819,
+    "std": 0.6847096136363636
+  },
+  {
+    "year": "2001",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.03989811956521739,
+    "std": 0.01760625
+  },
+  {
+    "year": "2001",
+    "metro_name": "LA",
+    "parameter": "PM10",
+    "mean": 2.61988,
+    "std": 2.776674
+  },
+  {
+    "year": "2001",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.8145714166666668,
+    "std": 0.3783593333333333
+  },
+  {
+    "year": "2001",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.0447342109375,
+    "std": 0.016547664062500002
+  },
+  {
+    "year": "2001",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.52024725,
+    "std": 0.44440050000000003
+  },
+  {
+    "year": "2001",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.06135666666666667,
+    "std": 0.022438708333333335
+  },
+  {
+    "year": "2001",
+    "metro_name": "Frenso",
+    "parameter": "PM10",
+    "mean": 36.48802466666667,
+    "std": 23.931715166666667
+  },
+  {
+    "year": "2001",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 0.939247125,
+    "std": 0.69110775
+  },
+  {
+    "year": "2001",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.05864804999999999,
+    "std": 0.011100200000000001
+  },
+  {
+    "year": "2001",
+    "metro_name": "Salt_lake_city",
+    "parameter": "PM10",
+    "mean": 29.41492825,
+    "std": 19.25211075
+  },
+  {
+    "year": "2001",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.48390741666666665,
+    "std": 0.40705983333333334
+  },
+  {
+    "year": "2001",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.038936261363636364,
+    "std": 0.019386363636363636
+  },
+  {
+    "year": "2001",
+    "metro_name": "Jackson",
+    "parameter": "CO",
+    "mean": 0.258068,
+    "std": 0.074676
+  },
+  {
+    "year": "2001",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.0514705,
+    "std": 0.007157
+  },
+  {
+    "year": "2001",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 11.426254,
+    "std": 6.378242
+  },
+  {
+    "year": "2001",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.5327716818181818,
+    "std": 0.3511410909090909
+  },
+  {
+    "year": "2001",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.052315529411764705,
+    "std": 0.019159573529411764
+  },
+  {
+    "year": "2001",
+    "metro_name": "Pittsburgh",
+    "parameter": "PM10",
+    "mean": 26.545164999999997,
+    "std": 12.298234
+  },
+  {
+    "year": "2002",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 0.8273875263157894,
+    "std": 0.6735001315789474
+  },
+  {
+    "year": "2002",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.0429104125,
+    "std": 0.017821375
+  },
+  {
+    "year": "2002",
+    "metro_name": "LA",
+    "parameter": "PM10",
+    "mean": 34.000772222222224,
+    "std": 15.521183999999998
+  },
+  {
+    "year": "2002",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.810186,
+    "std": 0.36150725
+  },
+  {
+    "year": "2002",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.04701652419354838,
+    "std": 0.018515580645161293
+  },
+  {
+    "year": "2002",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.511221125,
+    "std": 0.4146415
+  },
+  {
+    "year": "2002",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.061610958333333334,
+    "std": 0.023628208333333334
+  },
+  {
+    "year": "2002",
+    "metro_name": "Frenso",
+    "parameter": "PM10",
+    "mean": 36.29533375,
+    "std": 18.7776915
+  },
+  {
+    "year": "2002",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 0.9149075,
+    "std": 0.7137915
+  },
+  {
+    "year": "2002",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.0579537,
+    "std": 0.01258975
+  },
+  {
+    "year": "2002",
+    "metro_name": "Salt_lake_city",
+    "parameter": "PM10",
+    "mean": 29.23708125,
+    "std": 19.920243499999998
+  },
+  {
+    "year": "2002",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.3753843,
+    "std": 0.30819830000000004
+  },
+  {
+    "year": "2002",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.038033142857142856,
+    "std": 0.018579666666666668
+  },
+  {
+    "year": "2002",
+    "metro_name": "Jackson",
+    "parameter": "CO",
+    "mean": 0.3029868333333333,
+    "std": 0.22045716666666668
+  },
+  {
+    "year": "2002",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.05281975,
+    "std": 0.00787875
+  },
+  {
+    "year": "2002",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 9.789139,
+    "std": 5.533497
+  },
+  {
+    "year": "2002",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.44616290909090905,
+    "std": 0.29109354545454547
+  },
+  {
+    "year": "2002",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.05433118181818182,
+    "std": 0.022549416666666666
+  },
+  {
+    "year": "2002",
+    "metro_name": "Pittsburgh",
+    "parameter": "PM10",
+    "mean": 21.207870333333332,
+    "std": 9.740435666666668
+  },
+  {
+    "year": "2003",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 0.7715902647058824,
+    "std": 0.5941354411764705
+  },
+  {
+    "year": "2003",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.045547055555555556,
+    "std": 0.020875125
+  },
+  {
+    "year": "2003",
+    "metro_name": "LA",
+    "parameter": "PM10",
+    "mean": 29.730557299999997,
+    "std": 13.1743591
+  },
+  {
+    "year": "2003",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.7712223,
+    "std": 0.40252160000000003
+  },
+  {
+    "year": "2003",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.04428743103448276,
+    "std": 0.014956844827586207
+  },
+  {
+    "year": "2003",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.46689241666666664,
+    "std": 0.41815158333333335
+  },
+  {
+    "year": "2003",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.055511321428571424,
+    "std": 0.025343964285714286
+  },
+  {
+    "year": "2003",
+    "metro_name": "Frenso",
+    "parameter": "PM10",
+    "mean": 32.66983533333333,
+    "std": 17.22032
+  },
+  {
+    "year": "2003",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 0.916289,
+    "std": 0.68369075
+  },
+  {
+    "year": "2003",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.05919011666666667,
+    "std": 0.011242516666666667
+  },
+  {
+    "year": "2003",
+    "metro_name": "Salt_lake_city",
+    "parameter": "PM10",
+    "mean": 27.02754275,
+    "std": 24.508821
+  },
+  {
+    "year": "2003",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.5171209,
+    "std": 0.3486889
+  },
+  {
+    "year": "2003",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.04112078260869565,
+    "std": 0.020011347826086955
+  },
+  {
+    "year": "2003",
+    "metro_name": "Jackson",
+    "parameter": "CO",
+    "mean": 0.24582474999999998,
+    "std": 0.23907875
+  },
+  {
+    "year": "2003",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.0523965,
+    "std": 0.00779675
+  },
+  {
+    "year": "2003",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 11.739503000000001,
+    "std": 8.1517775
+  },
+  {
+    "year": "2003",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.5343745,
+    "std": 0.3012415909090909
+  },
+  {
+    "year": "2003",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.04698321875,
+    "std": 0.01776859375
+  },
+  {
+    "year": "2003",
+    "metro_name": "Pittsburgh",
+    "parameter": "PM10",
+    "mean": 24.5001995,
+    "std": 13.9890105
+  },
+  {
+    "year": "2004",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 0.6366329444444445,
+    "std": 0.5203390833333333
+  },
+  {
+    "year": "2004",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.04616228947368421,
+    "std": 0.017829513157894737
+  },
+  {
+    "year": "2004",
+    "metro_name": "LA",
+    "parameter": "PM10",
+    "mean": 28.713378000000002,
+    "std": 11.905831999999998
+  },
+  {
+    "year": "2004",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.833649,
+    "std": 0.3532905
+  },
+  {
+    "year": "2004",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.04066342307692308,
+    "std": 0.012452413461538461
+  },
+  {
+    "year": "2004",
+    "metro_name": "Chicago",
+    "parameter": "PM10",
+    "mean": 21.765771,
+    "std": 10.246457
+  },
+  {
+    "year": "2004",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.40016324999999997,
+    "std": 0.287480125
+  },
+  {
+    "year": "2004",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.05046275,
+    "std": 0.02278045
+  },
+  {
+    "year": "2004",
+    "metro_name": "Frenso",
+    "parameter": "PM10",
+    "mean": 30.274587200000003,
+    "std": 13.0266256
+  },
+  {
+    "year": "2004",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 0.81980425,
+    "std": 0.544064
+  },
+  {
+    "year": "2004",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.055279299999999996,
+    "std": 0.009957299999999999
+  },
+  {
+    "year": "2004",
+    "metro_name": "Salt_lake_city",
+    "parameter": "PM10",
+    "mean": 28.446244,
+    "std": 18.16407225
+  },
+  {
+    "year": "2004",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.41360260000000004,
+    "std": 0.2680142
+  },
+  {
+    "year": "2004",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.03941279761904762,
+    "std": 0.018921583333333332
+  },
+  {
+    "year": "2004",
+    "metro_name": "Houston",
+    "parameter": "PM10",
+    "mean": 18.584481,
+    "std": 8.6678985
+  },
+  {
+    "year": "2004",
+    "metro_name": "Jackson",
+    "parameter": "CO",
+    "mean": 0.2533325,
+    "std": 0.167772
+  },
+  {
+    "year": "2004",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.04809225,
+    "std": 0.006956
+  },
+  {
+    "year": "2004",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 10.601764500000002,
+    "std": 6.461516
+  },
+  {
+    "year": "2004",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.47171527272727276,
+    "std": 0.27402527272727273
+  },
+  {
+    "year": "2004",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.045564733333333336,
+    "std": 0.017141433333333334
+  },
+  {
+    "year": "2005",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 0.5479428529411765,
+    "std": 0.44829282352941174
+  },
+  {
+    "year": "2005",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.04278493055555556,
+    "std": 0.017261666666666665
+  },
+  {
+    "year": "2005",
+    "metro_name": "LA",
+    "parameter": "PM10",
+    "mean": 26.996873727272728,
+    "std": 12.029958909090908
+  },
+  {
+    "year": "2005",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.5925163999999999,
+    "std": 0.3043269
+  },
+  {
+    "year": "2005",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.04820826,
+    "std": 0.01619151
+  },
+  {
+    "year": "2005",
+    "metro_name": "Chicago",
+    "parameter": "PM10",
+    "mean": 25.893458,
+    "std": 12.082438
+  },
+  {
+    "year": "2005",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.393798,
+    "std": 0.271989625
+  },
+  {
+    "year": "2005",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.04809705,
+    "std": 0.022221150000000002
+  },
+  {
+    "year": "2005",
+    "metro_name": "Frenso",
+    "parameter": "PM10",
+    "mean": 29.1834946,
+    "std": 17.0758444
+  },
+  {
+    "year": "2005",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 0.780571,
+    "std": 0.587183625
+  },
+  {
+    "year": "2005",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.05707025,
+    "std": 0.01268740625
+  },
+  {
+    "year": "2005",
+    "metro_name": "Salt_lake_city",
+    "parameter": "PM10",
+    "mean": 24.655566999999998,
+    "std": 16.972934
+  },
+  {
+    "year": "2005",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.3074636,
+    "std": 0.2275504
+  },
+  {
+    "year": "2005",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.042703950000000004,
+    "std": 0.018654575
+  },
+  {
+    "year": "2005",
+    "metro_name": "Houston",
+    "parameter": "PM10",
+    "mean": 17.8915335,
+    "std": 7.232649
+  },
+  {
+    "year": "2005",
+    "metro_name": "Jackson",
+    "parameter": "CO",
+    "mean": 0.20512350000000001,
+    "std": 0.12903150000000002
+  },
+  {
+    "year": "2005",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.04888425,
+    "std": 0.00657475
+  },
+  {
+    "year": "2005",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 9.672768999999999,
+    "std": 6.257077
+  },
+  {
+    "year": "2005",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.4477984090909091,
+    "std": 0.2571301818181818
+  },
+  {
+    "year": "2005",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.04863033333333333,
+    "std": 0.018597316666666665
+  },
+  {
+    "year": "2006",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 0.5284207941176471,
+    "std": 0.4260696176470588
+  },
+  {
+    "year": "2006",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.04463451315789474,
+    "std": 0.017780131578947367
+  },
+  {
+    "year": "2006",
+    "metro_name": "LA",
+    "parameter": "PM10",
+    "mean": 28.215176363636363,
+    "std": 12.78710018181818
+  },
+  {
+    "year": "2006",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.5320919,
+    "std": 0.2773659
+  },
+  {
+    "year": "2006",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.041605930000000006,
+    "std": 0.013687419999999999
+  },
+  {
+    "year": "2006",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.40560825,
+    "std": 0.293178125
+  },
+  {
+    "year": "2006",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.0496276,
+    "std": 0.0231321
+  },
+  {
+    "year": "2006",
+    "metro_name": "Frenso",
+    "parameter": "PM10",
+    "mean": 32.3660954,
+    "std": 18.7769732
+  },
+  {
+    "year": "2006",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 0.626917,
+    "std": 0.469308
+  },
+  {
+    "year": "2006",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.06033201785714286,
+    "std": 0.012316124999999999
+  },
+  {
+    "year": "2006",
+    "metro_name": "Salt_lake_city",
+    "parameter": "PM10",
+    "mean": 24.327081999999997,
+    "std": 15.133708500000001
+  },
+  {
+    "year": "2006",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.31791416666666666,
+    "std": 0.246649
+  },
+  {
+    "year": "2006",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.04070010714285714,
+    "std": 0.01783222619047619
+  },
+  {
+    "year": "2006",
+    "metro_name": "Jackson",
+    "parameter": "CO",
+    "mean": 0.147345,
+    "std": 0.0632795
+  },
+  {
+    "year": "2006",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.0527725,
+    "std": 0.0098925
+  },
+  {
+    "year": "2006",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 10.9292655,
+    "std": 7.703054
+  },
+  {
+    "year": "2006",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.37033325,
+    "std": 0.2588832
+  },
+  {
+    "year": "2006",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.04847741666666667,
+    "std": 0.01713685
+  },
+  {
+    "year": "2006",
+    "metro_name": "Pittsburgh",
+    "parameter": "PM10",
+    "mean": 9.0,
+    "std": 0.0
+  },
+  {
+    "year": "2007",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 0.47889111764705883,
+    "std": 0.38902582352941173
+  },
+  {
+    "year": "2007",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.04312159210526316,
+    "std": 0.015833842105263157
+  },
+  {
+    "year": "2007",
+    "metro_name": "LA",
+    "parameter": "PM10",
+    "mean": 31.34224209090909,
+    "std": 23.524471545454546
+  },
+  {
+    "year": "2007",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.42084991666666666,
+    "std": 0.23824858333333332
+  },
+  {
+    "year": "2007",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.046398339999999996,
+    "std": 0.014503770000000001
+  },
+  {
+    "year": "2007",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.3596935,
+    "std": 0.279885125
+  },
+  {
+    "year": "2007",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.0484759,
+    "std": 0.0193482
+  },
+  {
+    "year": "2007",
+    "metro_name": "Frenso",
+    "parameter": "PM10",
+    "mean": 29.368435599999998,
+    "std": 17.228147
+  },
+  {
+    "year": "2007",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 0.6502941666666667,
+    "std": 0.5196058333333333
+  },
+  {
+    "year": "2007",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.05959434375,
+    "std": 0.0116465
+  },
+  {
+    "year": "2007",
+    "metro_name": "Salt_lake_city",
+    "parameter": "PM10",
+    "mean": 27.74906425,
+    "std": 18.868123750000002
+  },
+  {
+    "year": "2007",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.3227331666666667,
+    "std": 0.217844
+  },
+  {
+    "year": "2007",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.03796792045454545,
+    "std": 0.015995329545454545
+  },
+  {
+    "year": "2007",
+    "metro_name": "Jackson",
+    "parameter": "CO",
+    "mean": 0.1906745,
+    "std": 0.0569055
+  },
+  {
+    "year": "2007",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.05057825,
+    "std": 0.00770325
+  },
+  {
+    "year": "2007",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 11.481546999999999,
+    "std": 5.480218
+  },
+  {
+    "year": "2007",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.28005855,
+    "std": 0.24200085
+  },
+  {
+    "year": "2007",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.05042965,
+    "std": 0.017211833333333332
+  },
+  {
+    "year": "2008",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 0.48606492105263155,
+    "std": 0.368334
+  },
+  {
+    "year": "2008",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.04408509210526316,
+    "std": 0.016505223684210524
+  },
+  {
+    "year": "2008",
+    "metro_name": "LA",
+    "parameter": "PM10",
+    "mean": 27.06077763636364,
+    "std": 12.12481918181818
+  },
+  {
+    "year": "2008",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.3933408333333333,
+    "std": 0.22309958333333335
+  },
+  {
+    "year": "2008",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.0417415,
+    "std": 0.01203808
+  },
+  {
+    "year": "2008",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.3768395,
+    "std": 0.233942
+  },
+  {
+    "year": "2008",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.050293983333333334,
+    "std": 0.022983833333333332
+  },
+  {
+    "year": "2008",
+    "metro_name": "Frenso",
+    "parameter": "PM10",
+    "mean": 31.655371600000002,
+    "std": 17.2439432
+  },
+  {
+    "year": "2008",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 0.5509256666666666,
+    "std": 0.36980366666666664
+  },
+  {
+    "year": "2008",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.0545321875,
+    "std": 0.010960104166666667
+  },
+  {
+    "year": "2008",
+    "metro_name": "Salt_lake_city",
+    "parameter": "PM10",
+    "mean": 28.524331999999998,
+    "std": 18.892698799999998
+  },
+  {
+    "year": "2008",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.26665358333333333,
+    "std": 0.22148608333333333
+  },
+  {
+    "year": "2008",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.03872125,
+    "std": 0.015344666666666668
+  },
+  {
+    "year": "2008",
+    "metro_name": "Jackson",
+    "parameter": "CO",
+    "mean": 0.2021225,
+    "std": 0.064834
+  },
+  {
+    "year": "2008",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.0492875,
+    "std": 0.00818575
+  },
+  {
+    "year": "2008",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 9.53427,
+    "std": 8.350703
+  },
+  {
+    "year": "2008",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.26608705555555556,
+    "std": 0.1823913888888889
+  },
+  {
+    "year": "2008",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.04921842857142857,
+    "std": 0.016183869047619048
+  },
+  {
+    "year": "2009",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 0.39900894444444446,
+    "std": 0.3243144722222222
+  },
+  {
+    "year": "2009",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.045084680555555555,
+    "std": 0.01644122222222222
+  },
+  {
+    "year": "2009",
+    "metro_name": "LA",
+    "parameter": "PM10",
+    "mean": 25.937119166666665,
+    "std": 10.676467
+  },
+  {
+    "year": "2009",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.43372208333333334,
+    "std": 0.22446549999999998
+  },
+  {
+    "year": "2009",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.03901014,
+    "std": 0.01286646
+  },
+  {
+    "year": "2009",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.350376875,
+    "std": 0.244545625
+  },
+  {
+    "year": "2009",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.046250375,
+    "std": 0.020412291666666665
+  },
+  {
+    "year": "2009",
+    "metro_name": "Frenso",
+    "parameter": "PM10",
+    "mean": 26.4772144,
+    "std": 14.371146999999999
+  },
+  {
+    "year": "2009",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 0.47174325,
+    "std": 0.3940375
+  },
+  {
+    "year": "2009",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.0554235,
+    "std": 0.010235875
+  },
+  {
+    "year": "2009",
+    "metro_name": "Salt_lake_city",
+    "parameter": "PM10",
+    "mean": 27.247685,
+    "std": 16.372013
+  },
+  {
+    "year": "2009",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.21671574999999998,
+    "std": 0.176516
+  },
+  {
+    "year": "2009",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.03743470238095238,
+    "std": 0.015196845238095238
+  },
+  {
+    "year": "2009",
+    "metro_name": "Jackson",
+    "parameter": "CO",
+    "mean": 0.1782285,
+    "std": 0.07531550000000001
+  },
+  {
+    "year": "2009",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.047217666666666665,
+    "std": 0.008162333333333332
+  },
+  {
+    "year": "2009",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 8.8270825,
+    "std": 7.133665
+  },
+  {
+    "year": "2009",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.25485283333333336,
+    "std": 0.19145299999999998
+  },
+  {
+    "year": "2009",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.043871708333333335,
+    "std": 0.013938395833333332
+  },
+  {
+    "year": "2010",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 0.40430097368421053,
+    "std": 0.284311947368421
+  },
+  {
+    "year": "2010",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.04251902631578947,
+    "std": 0.01349982894736842
+  },
+  {
+    "year": "2010",
+    "metro_name": "LA",
+    "parameter": "PM10",
+    "mean": 23.293824090909087,
+    "std": 18.492950818181818
+  },
+  {
+    "year": "2010",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.45309225000000003,
+    "std": 0.20536783333333333
+  },
+  {
+    "year": "2010",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.04447911458333333,
+    "std": 0.011457947916666667
+  },
+  {
+    "year": "2010",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.292298375,
+    "std": 0.178898
+  },
+  {
+    "year": "2010",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.048933796875,
+    "std": 0.019610171875
+  },
+  {
+    "year": "2010",
+    "metro_name": "Frenso",
+    "parameter": "PM10",
+    "mean": 23.3602448,
+    "std": 12.795770200000002
+  },
+  {
+    "year": "2010",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 0.390984,
+    "std": 0.311304
+  },
+  {
+    "year": "2010",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.053729,
+    "std": 0.009555666666666665
+  },
+  {
+    "year": "2010",
+    "metro_name": "Salt_lake_city",
+    "parameter": "PM10",
+    "mean": 28.0527965,
+    "std": 29.27839325
+  },
+  {
+    "year": "2010",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.22946221428571428,
+    "std": 0.1489262857142857
+  },
+  {
+    "year": "2010",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.039259760869565216,
+    "std": 0.015093989130434781
+  },
+  {
+    "year": "2010",
+    "metro_name": "Jackson",
+    "parameter": "CO",
+    "mean": 0.206403,
+    "std": 0.05966825
+  },
+  {
+    "year": "2010",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.05199391666666667,
+    "std": 0.0073613333333333334
+  },
+  {
+    "year": "2010",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 7.902807,
+    "std": 7.279564
+  },
+  {
+    "year": "2010",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.2706493,
+    "std": 0.1612226
+  },
+  {
+    "year": "2010",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.05001283333333333,
+    "std": 0.0159331875
+  },
+  {
+    "year": "2011",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 0.40341662500000003,
+    "std": 0.3151596
+  },
+  {
+    "year": "2011",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.04334392105263157,
+    "std": 0.014051355263157895
+  },
+  {
+    "year": "2011",
+    "metro_name": "LA",
+    "parameter": "PM10",
+    "mean": 22.655877153846156,
+    "std": 9.984436923076922
+  },
+  {
+    "year": "2011",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.4370049166666667,
+    "std": 0.22594583333333332
+  },
+  {
+    "year": "2011",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.041982340909090914,
+    "std": 0.013796784090909092
+  },
+  {
+    "year": "2011",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.3216057,
+    "std": 0.22581860000000004
+  },
+  {
+    "year": "2011",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.0524145,
+    "std": 0.020288125
+  },
+  {
+    "year": "2011",
+    "metro_name": "Frenso",
+    "parameter": "PM10",
+    "mean": 26.312367599999998,
+    "std": 16.727680799999998
+  },
+  {
+    "year": "2011",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 0.34543599999999997,
+    "std": 0.263822
+  },
+  {
+    "year": "2011",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.05631008333333334,
+    "std": 0.008687416666666666
+  },
+  {
+    "year": "2011",
+    "metro_name": "Salt_lake_city",
+    "parameter": "PM10",
+    "mean": 21.89354925,
+    "std": 14.8853355
+  },
+  {
+    "year": "2011",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.22805666666666669,
+    "std": 0.15324441666666666
+  },
+  {
+    "year": "2011",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.04052349,
+    "std": 0.0160419
+  },
+  {
+    "year": "2011",
+    "metro_name": "Houston",
+    "parameter": "PM10",
+    "mean": 26.260656,
+    "std": 15.847712
+  },
+  {
+    "year": "2011",
+    "metro_name": "Jackson",
+    "parameter": "CO",
+    "mean": 0.17131425,
+    "std": 0.04880425
+  },
+  {
+    "year": "2011",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.048014125,
+    "std": 0.007639125
+  },
+  {
+    "year": "2011",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 6.920798,
+    "std": 4.9738245
+  },
+  {
+    "year": "2011",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.21994433333333333,
+    "std": 0.15307725
+  },
+  {
+    "year": "2011",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.04619360714285714,
+    "std": 0.01607625
+  },
+  {
+    "year": "2011",
+    "metro_name": "Pittsburgh",
+    "parameter": "PM10",
+    "mean": 17.428571,
+    "std": 8.341114
+  },
+  {
+    "year": "2012",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 0.40779819999999994,
+    "std": 0.282904125
+  },
+  {
+    "year": "2012",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.04458076315789474,
+    "std": 0.014580605263157895
+  },
+  {
+    "year": "2012",
+    "metro_name": "LA",
+    "parameter": "PM10",
+    "mean": 21.874392615384615,
+    "std": 9.730231846153846
+  },
+  {
+    "year": "2012",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.4087813333333333,
+    "std": 0.18206825000000001
+  },
+  {
+    "year": "2012",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.047013488636363635,
+    "std": 0.01593478409090909
+  },
+  {
+    "year": "2012",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.4503545,
+    "std": 0.26168559999999996
+  },
+  {
+    "year": "2012",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.050052,
+    "std": 0.018556305555555555
+  },
+  {
+    "year": "2012",
+    "metro_name": "Frenso",
+    "parameter": "PM10",
+    "mean": 33.44332157142857,
+    "std": 18.78419457142857
+  },
+  {
+    "year": "2012",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 0.3553325,
+    "std": 0.2832225
+  },
+  {
+    "year": "2012",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.05968357142857143,
+    "std": 0.009467107142857143
+  },
+  {
+    "year": "2012",
+    "metro_name": "Salt_lake_city",
+    "parameter": "PM10",
+    "mean": 21.0447605,
+    "std": 12.1477265
+  },
+  {
+    "year": "2012",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.23261183333333335,
+    "std": 0.15670183333333335
+  },
+  {
+    "year": "2012",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.03953896666666667,
+    "std": 0.015418133333333334
+  },
+  {
+    "year": "2012",
+    "metro_name": "Houston",
+    "parameter": "PM10",
+    "mean": 21.155511,
+    "std": 18.156707
+  },
+  {
+    "year": "2012",
+    "metro_name": "Jackson",
+    "parameter": "CO",
+    "mean": 0.20442475,
+    "std": 0.076224
+  },
+  {
+    "year": "2012",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.052014875,
+    "std": 0.007825375
+  },
+  {
+    "year": "2012",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 10.033344,
+    "std": 9.0855195
+  },
+  {
+    "year": "2012",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.23286841666666666,
+    "std": 0.15594325
+  },
+  {
+    "year": "2012",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.04819391666666666,
+    "std": 0.016164083333333332
+  },
+  {
+    "year": "2012",
+    "metro_name": "Pittsburgh",
+    "parameter": "PM10",
+    "mean": 17.054545,
+    "std": 7.44008
+  },
+  {
+    "year": "2013",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 0.38054709999999997,
+    "std": 0.28853785
+  },
+  {
+    "year": "2013",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.044645947368421056,
+    "std": 0.013002513157894737
+  },
+  {
+    "year": "2013",
+    "metro_name": "LA",
+    "parameter": "PM10",
+    "mean": 26.15551992857143,
+    "std": 11.097638642857143
+  },
+  {
+    "year": "2013",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.32594725,
+    "std": 0.16268749999999998
+  },
+  {
+    "year": "2013",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.04246830434782609,
+    "std": 0.012432054347826085
+  },
+  {
+    "year": "2013",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.364819,
+    "std": 0.278051
+  },
+  {
+    "year": "2013",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.053113,
+    "std": 0.01723975
+  },
+  {
+    "year": "2013",
+    "metro_name": "Frenso",
+    "parameter": "PM10",
+    "mean": 40.004228714285716,
+    "std": 22.515589428571428
+  },
+  {
+    "year": "2013",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 0.3612735,
+    "std": 0.2771985
+  },
+  {
+    "year": "2013",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.05546215,
+    "std": 0.01026985
+  },
+  {
+    "year": "2013",
+    "metro_name": "Salt_lake_city",
+    "parameter": "PM10",
+    "mean": 22.1843905,
+    "std": 15.06639475
+  },
+  {
+    "year": "2013",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.22457333333333332,
+    "std": 0.16213483333333334
+  },
+  {
+    "year": "2013",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.03747622727272727,
+    "std": 0.014115484848484848
+  },
+  {
+    "year": "2013",
+    "metro_name": "Houston",
+    "parameter": "PM10",
+    "mean": 20.284356,
+    "std": 13.358131
+  },
+  {
+    "year": "2013",
+    "metro_name": "Jackson",
+    "parameter": "CO",
+    "mean": 0.21328049999999998,
+    "std": 0.100017
+  },
+  {
+    "year": "2013",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.0479915,
+    "std": 0.0074737499999999995
+  },
+  {
+    "year": "2013",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 8.307126,
+    "std": 6.846435
+  },
+  {
+    "year": "2013",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.2487932142857143,
+    "std": 0.15072671428571427
+  },
+  {
+    "year": "2013",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.043349515625,
+    "std": 0.011900796875
+  },
+  {
+    "year": "2013",
+    "metro_name": "Pittsburgh",
+    "parameter": "PM10",
+    "mean": 14.390476,
+    "std": 7.405164
+  },
+  {
+    "year": "2014",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 0.3595643157894737,
+    "std": 0.2782615789473684
+  },
+  {
+    "year": "2014",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.04675976388888889,
+    "std": 0.014109277777777778
+  },
+  {
+    "year": "2014",
+    "metro_name": "LA",
+    "parameter": "PM10",
+    "mean": 28.504810285714285,
+    "std": 12.368179357142859
+  },
+  {
+    "year": "2014",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.4075755,
+    "std": 0.181023
+  },
+  {
+    "year": "2014",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.043044034090909095,
+    "std": 0.012116011363636364
+  },
+  {
+    "year": "2014",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.2894294,
+    "std": 0.1583739
+  },
+  {
+    "year": "2014",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.05342870833333333,
+    "std": 0.017404541666666665
+  },
+  {
+    "year": "2014",
+    "metro_name": "Frenso",
+    "parameter": "PM10",
+    "mean": 33.577115142857146,
+    "std": 22.441596285714287
+  },
+  {
+    "year": "2014",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 0.35513799999999995,
+    "std": 0.279364
+  },
+  {
+    "year": "2014",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.052122375,
+    "std": 0.0086535
+  },
+  {
+    "year": "2014",
+    "metro_name": "Salt_lake_city",
+    "parameter": "PM10",
+    "mean": 15.70355,
+    "std": 12.2070555
+  },
+  {
+    "year": "2014",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.24748066666666668,
+    "std": 0.14525591666666668
+  },
+  {
+    "year": "2014",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.03550279761904762,
+    "std": 0.013011690476190475
+  },
+  {
+    "year": "2014",
+    "metro_name": "Houston",
+    "parameter": "PM10",
+    "mean": 22.44308,
+    "std": 15.185587
+  },
+  {
+    "year": "2014",
+    "metro_name": "Jackson",
+    "parameter": "CO",
+    "mean": 0.1368675,
+    "std": 0.0820065
+  },
+  {
+    "year": "2014",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.047171000000000005,
+    "std": 0.00694175
+  },
+  {
+    "year": "2014",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 8.242308333333334,
+    "std": 6.4019569999999995
+  },
+  {
+    "year": "2014",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.28842142857142855,
+    "std": 0.165465
+  },
+  {
+    "year": "2014",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.04457113333333333,
+    "std": 0.012302583333333334
+  },
+  {
+    "year": "2014",
+    "metro_name": "Pittsburgh",
+    "parameter": "PM10",
+    "mean": 16.957983,
+    "std": 7.504117
+  },
+  {
+    "year": "2015",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 0.36922573684210525,
+    "std": 0.2549465
+  },
+  {
+    "year": "2015",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.047540544117647056,
+    "std": 0.014415514705882353
+  },
+  {
+    "year": "2015",
+    "metro_name": "LA",
+    "parameter": "PM10",
+    "mean": 24.477038099999998,
+    "std": 12.2073772
+  },
+  {
+    "year": "2015",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.49479075,
+    "std": 0.215858
+  },
+  {
+    "year": "2015",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.04300721590909091,
+    "std": 0.011517511363636363
+  },
+  {
+    "year": "2015",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.2734606,
+    "std": 0.1570373
+  },
+  {
+    "year": "2015",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.05087203571428572,
+    "std": 0.018146642857142854
+  },
+  {
+    "year": "2015",
+    "metro_name": "Frenso",
+    "parameter": "PM10",
+    "mean": 32.10769071428572,
+    "std": 19.005739428571427
+  },
+  {
+    "year": "2015",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 0.3637075,
+    "std": 0.27124349999999997
+  },
+  {
+    "year": "2015",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.0572785625,
+    "std": 0.009779375
+  },
+  {
+    "year": "2015",
+    "metro_name": "Salt_lake_city",
+    "parameter": "PM10",
+    "mean": 16.224535,
+    "std": 12.829912199999999
+  },
+  {
+    "year": "2015",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.3074868333333333,
+    "std": 0.1598205
+  },
+  {
+    "year": "2015",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.03684055803571429,
+    "std": 0.016042183035714287
+  },
+  {
+    "year": "2015",
+    "metro_name": "Houston",
+    "parameter": "PM10",
+    "mean": 19.047422,
+    "std": 14.952557
+  },
+  {
+    "year": "2015",
+    "metro_name": "Jackson",
+    "parameter": "CO",
+    "mean": 0.14700249999999998,
+    "std": 0.059716
+  },
+  {
+    "year": "2015",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.0464805,
+    "std": 0.007589125
+  },
+  {
+    "year": "2015",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 9.799366333333333,
+    "std": 8.614001333333333
+  },
+  {
+    "year": "2015",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.3136318,
+    "std": 0.175058
+  },
+  {
+    "year": "2015",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.04697375,
+    "std": 0.013876678571428571
+  },
+  {
+    "year": "2015",
+    "metro_name": "Pittsburgh",
+    "parameter": "PM10",
+    "mean": 17.106195,
+    "std": 7.871017
+  },
+  {
+    "year": "2016",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 0.3734440789473684,
+    "std": 0.23781605263157896
+  },
+  {
+    "year": "2016",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.04695320588235294,
+    "std": 0.013946073529411764
+  },
+  {
+    "year": "2016",
+    "metro_name": "LA",
+    "parameter": "PM10",
+    "mean": 25.841078,
+    "std": 13.549779899999999
+  },
+  {
+    "year": "2016",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.20823524999999998,
+    "std": 0.12595800000000001
+  },
+  {
+    "year": "2016",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.044561833333333335,
+    "std": 0.013011
+  },
+  {
+    "year": "2016",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.29701933333333336,
+    "std": 0.18863016666666668
+  },
+  {
+    "year": "2016",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.05106496428571428,
+    "std": 0.018453035714285717
+  },
+  {
+    "year": "2016",
+    "metro_name": "Frenso",
+    "parameter": "PM10",
+    "mean": 31.24025857142857,
+    "std": 18.489650285714283
+  },
+  {
+    "year": "2016",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 0.441485,
+    "std": 0.2893875
+  },
+  {
+    "year": "2016",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.0554705625,
+    "std": 0.0090595625
+  },
+  {
+    "year": "2016",
+    "metro_name": "Salt_lake_city",
+    "parameter": "PM10",
+    "mean": 15.245996428571429,
+    "std": 14.000964285714286
+  },
+  {
+    "year": "2016",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.2775735,
+    "std": 0.15426966666666667
+  },
+  {
+    "year": "2016",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.0378945125,
+    "std": 0.012554325
+  },
+  {
+    "year": "2016",
+    "metro_name": "Houston",
+    "parameter": "PM10",
+    "mean": 15.8665,
+    "std": 12.957343
+  },
+  {
+    "year": "2016",
+    "metro_name": "Jackson",
+    "parameter": "CO",
+    "mean": 0.17823250000000002,
+    "std": 0.043399
+  },
+  {
+    "year": "2016",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.04510425,
+    "std": 0.007904875
+  },
+  {
+    "year": "2016",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 8.528923,
+    "std": 6.460373
+  },
+  {
+    "year": "2016",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.2629914,
+    "std": 0.1692147
+  },
+  {
+    "year": "2016",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.04558677027027027,
+    "std": 0.013331479729729728
+  },
+  {
+    "year": "2016",
+    "metro_name": "Pittsburgh",
+    "parameter": "PM10",
+    "mean": 14.195876,
+    "std": 6.209266
+  },
+  {
+    "year": "2017",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 0.379658052631579,
+    "std": 0.2588371052631579
+  },
+  {
+    "year": "2017",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.048829985294117646,
+    "std": 0.01490030882352941
+  },
+  {
+    "year": "2017",
+    "metro_name": "LA",
+    "parameter": "PM10",
+    "mean": 26.1435635,
+    "std": 13.467423166666668
+  },
+  {
+    "year": "2017",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.24726175,
+    "std": 0.15108475
+  },
+  {
+    "year": "2017",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.044488523809523804,
+    "std": 0.012105071428571429
+  },
+  {
+    "year": "2017",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.27467083333333336,
+    "std": 0.17901633333333333
+  },
+  {
+    "year": "2017",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.051772821428571425,
+    "std": 0.016815357142857142
+  },
+  {
+    "year": "2017",
+    "metro_name": "Frenso",
+    "parameter": "PM10",
+    "mean": 35.235240625,
+    "std": 25.176283
+  },
+  {
+    "year": "2017",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 0.29255549999999997,
+    "std": 0.2215605
+  },
+  {
+    "year": "2017",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.0514294375,
+    "std": 0.012622875
+  },
+  {
+    "year": "2017",
+    "metro_name": "Salt_lake_city",
+    "parameter": "PM10",
+    "mean": 17.592442,
+    "std": 23.09773571428571
+  },
+  {
+    "year": "2017",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.32959083333333333,
+    "std": 0.13930783333333333
+  },
+  {
+    "year": "2017",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.0375815625,
+    "std": 0.0127306625
+  },
+  {
+    "year": "2017",
+    "metro_name": "Houston",
+    "parameter": "PM10",
+    "mean": 17.763774,
+    "std": 16.367055
+  },
+  {
+    "year": "2017",
+    "metro_name": "Jackson",
+    "parameter": "CO",
+    "mean": 0.192778,
+    "std": 0.0485545
+  },
+  {
+    "year": "2017",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.04781975,
+    "std": 0.006476125
+  },
+  {
+    "year": "2017",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 8.452128,
+    "std": 7.349907333333333
+  },
+  {
+    "year": "2017",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.268128,
+    "std": 0.16412508333333334
+  },
+  {
+    "year": "2017",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.04318531666666667,
+    "std": 0.012181866666666668
+  },
+  {
+    "year": "2017",
+    "metro_name": "Pittsburgh",
+    "parameter": "PM10",
+    "mean": 13.956897,
+    "std": 5.991867
+  },
+  {
+    "year": "2018",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 0.36185930555555557,
+    "std": 0.24766505555555554
+  },
+  {
+    "year": "2018",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.046856921875,
+    "std": 0.01358565625
+  },
+  {
+    "year": "2018",
+    "metro_name": "LA",
+    "parameter": "PM10",
+    "mean": 25.1546687,
+    "std": 11.756038100000001
+  },
+  {
+    "year": "2018",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.26082175,
+    "std": 0.16904349999999999
+  },
+  {
+    "year": "2018",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.043507476190476194,
+    "std": 0.013014976190476191
+  },
+  {
+    "year": "2018",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.2697525,
+    "std": 0.17671533333333334
+  },
+  {
+    "year": "2018",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.05040792857142857,
+    "std": 0.01736675
+  },
+  {
+    "year": "2018",
+    "metro_name": "Frenso",
+    "parameter": "PM10",
+    "mean": 37.013912875,
+    "std": 25.237073375
+  },
+  {
+    "year": "2018",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 0.1776955,
+    "std": 0.22093166666666667
+  },
+  {
+    "year": "2018",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.050117125000000005,
+    "std": 0.014482
+  },
+  {
+    "year": "2018",
+    "metro_name": "Salt_lake_city",
+    "parameter": "PM10",
+    "mean": 16.716857333333333,
+    "std": 13.451977333333332
+  },
+  {
+    "year": "2018",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.33082116666666667,
+    "std": 0.14245333333333335
+  },
+  {
+    "year": "2018",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.0354162875,
+    "std": 0.014386312500000002
+  },
+  {
+    "year": "2018",
+    "metro_name": "Houston",
+    "parameter": "PM10",
+    "mean": 18.318917,
+    "std": 18.245703
+  },
+  {
+    "year": "2018",
+    "metro_name": "Jackson",
+    "parameter": "CO",
+    "mean": 0.16144750000000002,
+    "std": 0.048960500000000004
+  },
+  {
+    "year": "2018",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.04928408333333333,
+    "std": 0.006847166666666667
+  },
+  {
+    "year": "2018",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 8.752987666666668,
+    "std": 7.630071
+  },
+  {
+    "year": "2018",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.30454349999999997,
+    "std": 0.1491528
+  },
+  {
+    "year": "2018",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.041657933333333334,
+    "std": 0.013996633333333335
+  },
+  {
+    "year": "2018",
+    "metro_name": "Pittsburgh",
+    "parameter": "PM10",
+    "mean": 12.727273,
+    "std": 5.42393
+  },
+  {
+    "year": "2019",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 0.3414837777777778,
+    "std": 0.20315041666666667
+  },
+  {
+    "year": "2019",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.046907015625,
+    "std": 0.013244015625
+  },
+  {
+    "year": "2019",
+    "metro_name": "LA",
+    "parameter": "PM10",
+    "mean": 22.88755408333333,
+    "std": 14.435548666666667
+  },
+  {
+    "year": "2019",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.3155751666666667,
+    "std": 0.15793749999999998
+  },
+  {
+    "year": "2019",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.04238658333333333,
+    "std": 0.011346583333333334
+  },
+  {
+    "year": "2019",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.29465875,
+    "std": 0.20568575
+  },
+  {
+    "year": "2019",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.04823657142857143,
+    "std": 0.0151165
+  },
+  {
+    "year": "2019",
+    "metro_name": "Frenso",
+    "parameter": "PM10",
+    "mean": 30.571813,
+    "std": 27.272097
+  },
+  {
+    "year": "2019",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 0.25273825,
+    "std": 0.22880475
+  },
+  {
+    "year": "2019",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.0425797,
+    "std": 0.010684075
+  },
+  {
+    "year": "2019",
+    "metro_name": "Salt_lake_city",
+    "parameter": "PM10",
+    "mean": 17.239743750000002,
+    "std": 11.33122475
+  },
+  {
+    "year": "2019",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.29705699999999996,
+    "std": 0.15937916666666666
+  },
+  {
+    "year": "2019",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.0374711125,
+    "std": 0.013733
+  },
+  {
+    "year": "2019",
+    "metro_name": "Houston",
+    "parameter": "PM10",
+    "mean": 20.570755,
+    "std": 12.311805
+  },
+  {
+    "year": "2019",
+    "metro_name": "Jackson",
+    "parameter": "CO",
+    "mean": 0.12094950000000002,
+    "std": 0.029873
+  },
+  {
+    "year": "2019",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.04657533333333333,
+    "std": 0.006351583333333333
+  },
+  {
+    "year": "2019",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 7.097118666666667,
+    "std": 6.053827666666667
+  },
+  {
+    "year": "2019",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.3157406,
+    "std": 0.1696132
+  },
+  {
+    "year": "2019",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.04440933333333333,
+    "std": 0.01139445
+  },
+  {
+    "year": "2019",
+    "metro_name": "Pittsburgh",
+    "parameter": "PM10",
+    "mean": 14.297872,
+    "std": 7.164473
+  },
+  {
+    "year": "2020",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 0.3593375588235294,
+    "std": 0.24116529411764703
+  },
+  {
+    "year": "2020",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.049997117647058824,
+    "std": 0.016250323529411765
+  },
+  {
+    "year": "2020",
+    "metro_name": "LA",
+    "parameter": "PM10",
+    "mean": 27.0461955,
+    "std": 16.3466984
+  },
+  {
+    "year": "2020",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.27756000000000003,
+    "std": 0.12233425
+  },
+  {
+    "year": "2020",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.04240288043478261,
+    "std": 0.013053228260869564
+  },
+  {
+    "year": "2020",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.39669683333333333,
+    "std": 0.27531716666666667
+  },
+  {
+    "year": "2020",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.04708232142857143,
+    "std": 0.016602785714285716
+  },
+  {
+    "year": "2020",
+    "metro_name": "Frenso",
+    "parameter": "PM10",
+    "mean": 48.4160975,
+    "std": 42.63657475
+  },
+  {
+    "year": "2020",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 0.104376,
+    "std": 0.21061749999999999
+  },
+  {
+    "year": "2020",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.044290777777777776,
+    "std": 0.012861222222222224
+  },
+  {
+    "year": "2020",
+    "metro_name": "Salt_lake_city",
+    "parameter": "PM10",
+    "mean": 21.707826999999998,
+    "std": 14.636317333333333
+  },
+  {
+    "year": "2020",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.29304083333333336,
+    "std": 0.14404583333333335
+  },
+  {
+    "year": "2020",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.0364701,
+    "std": 0.0132005
+  },
+  {
+    "year": "2020",
+    "metro_name": "Houston",
+    "parameter": "PM10",
+    "mean": 19.595341,
+    "std": 15.871528
+  },
+  {
+    "year": "2020",
+    "metro_name": "Jackson",
+    "parameter": "CO",
+    "mean": 0.14255299999999999,
+    "std": 0.13363350000000002
+  },
+  {
+    "year": "2020",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.046709625,
+    "std": 0.0061285
+  },
+  {
+    "year": "2020",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 8.175538666666666,
+    "std": 7.917690666666666
+  },
+  {
+    "year": "2020",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.3520472,
+    "std": 0.1656221
+  },
+  {
+    "year": "2020",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.040233349999999994,
+    "std": 0.0109352
+  },
+  {
+    "year": "2020",
+    "metro_name": "Pittsburgh",
+    "parameter": "PM10",
+    "mean": 13.128571,
+    "std": 5.833242
+  },
+  {
+    "year": "2021",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 0.3568470294117647,
+    "std": 0.20400305882352943
+  },
+  {
+    "year": "2021",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.04714402941176471,
+    "std": 0.012554970588235294
+  },
+  {
+    "year": "2021",
+    "metro_name": "LA",
+    "parameter": "PM10",
+    "mean": 22.57969008,
+    "std": 11.139617840000001
+  },
+  {
+    "year": "2021",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.2426088333333333,
+    "std": 0.10367783333333334
+  },
+  {
+    "year": "2021",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.04422314285714286,
+    "std": 0.012153845238095238
+  },
+  {
+    "year": "2021",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.3553376666666667,
+    "std": 0.20376233333333335
+  },
+  {
+    "year": "2021",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.04671389285714286,
+    "std": 0.01673457142857143
+  },
+  {
+    "year": "2021",
+    "metro_name": "Frenso",
+    "parameter": "PM10",
+    "mean": 38.524595142857144,
+    "std": 28.354978428571428
+  },
+  {
+    "year": "2021",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 0.136457,
+    "std": 0.20357609999999998
+  },
+  {
+    "year": "2021",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.047935025,
+    "std": 0.01508315
+  },
+  {
+    "year": "2021",
+    "metro_name": "Salt_lake_city",
+    "parameter": "PM10",
+    "mean": 23.343523,
+    "std": 18.745925833333335
+  },
+  {
+    "year": "2021",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.3482908333333334,
+    "std": 0.16152183333333334
+  },
+  {
+    "year": "2021",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.03730541666666667,
+    "std": 0.014055857142857144
+  },
+  {
+    "year": "2021",
+    "metro_name": "Houston",
+    "parameter": "PM10",
+    "mean": 20.28066,
+    "std": 17.595449
+  },
+  {
+    "year": "2021",
+    "metro_name": "Jackson",
+    "parameter": "CO",
+    "mean": 0.131711,
+    "std": 0.055147
+  },
+  {
+    "year": "2021",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.04910825,
+    "std": 0.007853124999999999
+  },
+  {
+    "year": "2021",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 6.437666666666666,
+    "std": 5.887890333333334
+  },
+  {
+    "year": "2021",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.3445055,
+    "std": 0.1463104
+  },
+  {
+    "year": "2021",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.0431856875,
+    "std": 0.01163978125
+  },
+  {
+    "year": "2021",
+    "metro_name": "Pittsburgh",
+    "parameter": "PM10",
+    "mean": 14.022222,
+    "std": 6.222427
+  },
+  {
+    "year": "2022",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 0.34007107142857146,
+    "std": 0.20273524999999998
+  },
+  {
+    "year": "2022",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.0481428125,
+    "std": 0.013227125
+  },
+  {
+    "year": "2022",
+    "metro_name": "LA",
+    "parameter": "PM10",
+    "mean": 21.683657857142858,
+    "std": 10.124184142857143
+  },
+  {
+    "year": "2022",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.22669183333333334,
+    "std": 0.1009525
+  },
+  {
+    "year": "2022",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.04296838095238095,
+    "std": 0.011409380952380952
+  },
+  {
+    "year": "2022",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.37037216666666667,
+    "std": 0.23603816666666666
+  },
+  {
+    "year": "2022",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.04637632142857143,
+    "std": 0.015346321428571428
+  },
+  {
+    "year": "2022",
+    "metro_name": "Frenso",
+    "parameter": "PM10",
+    "mean": 38.449342,
+    "std": 20.872966428571427
+  },
+  {
+    "year": "2022",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 0.17199029999999998,
+    "std": 0.2085334
+  },
+  {
+    "year": "2022",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.045284275,
+    "std": 0.012698175
+  },
+  {
+    "year": "2022",
+    "metro_name": "Salt_lake_city",
+    "parameter": "PM10",
+    "mean": 23.43942675,
+    "std": 19.1800985
+  },
+  {
+    "year": "2022",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.343896,
+    "std": 0.16789416666666668
+  },
+  {
+    "year": "2022",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.03942421,
+    "std": 0.01374426
+  },
+  {
+    "year": "2022",
+    "metro_name": "Houston",
+    "parameter": "PM10",
+    "mean": 20.157568,
+    "std": 14.717172
+  },
+  {
+    "year": "2022",
+    "metro_name": "Jackson",
+    "parameter": "CO",
+    "mean": 0.113136,
+    "std": 0.0245215
+  },
+  {
+    "year": "2022",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.046392625,
+    "std": 0.005004875
+  },
+  {
+    "year": "2022",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 4.113839,
+    "std": 4.99034
+  },
+  {
+    "year": "2022",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.3472464,
+    "std": 0.15779769999999999
+  },
+  {
+    "year": "2022",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.043502328124999996,
+    "std": 0.011238921875
+  },
+  {
+    "year": "2022",
+    "metro_name": "Pittsburgh",
+    "parameter": "PM10",
+    "mean": 12.8,
+    "std": 6.377174
+  },
+  {
+    "year": "2023",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 0.32632625,
+    "std": 0.19754825
+  },
+  {
+    "year": "2023",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.047565053571428574,
+    "std": 0.013728642857142858
+  },
+  {
+    "year": "2023",
+    "metro_name": "LA",
+    "parameter": "PM10",
+    "mean": 17.7246975,
+    "std": 10.900608166666666
+  },
+  {
+    "year": "2023",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.26112383333333333,
+    "std": 0.1301545
+  },
+  {
+    "year": "2023",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.04676760714285714,
+    "std": 0.014083011904761905
+  },
+  {
+    "year": "2023",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.3200286666666667,
+    "std": 0.188843
+  },
+  {
+    "year": "2023",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.04705421428571428,
+    "std": 0.014180285714285715
+  },
+  {
+    "year": "2023",
+    "metro_name": "Frenso",
+    "parameter": "PM10",
+    "mean": 27.329240400000003,
+    "std": 19.655377199999997
+  },
+  {
+    "year": "2023",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 0.1747387,
+    "std": 0.1977954
+  },
+  {
+    "year": "2023",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.044686833333333335,
+    "std": 0.013451222222222222
+  },
+  {
+    "year": "2023",
+    "metro_name": "Salt_lake_city",
+    "parameter": "PM10",
+    "mean": 18.067127333333335,
+    "std": 11.622245
+  },
+  {
+    "year": "2023",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.33259083333333334,
+    "std": 0.15608283333333334
+  },
+  {
+    "year": "2023",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.04006870238095238,
+    "std": 0.015555845238095238
+  },
+  {
+    "year": "2023",
+    "metro_name": "Houston",
+    "parameter": "PM10",
+    "mean": 24.680571,
+    "std": 18.339384
+  },
+  {
+    "year": "2023",
+    "metro_name": "Jackson",
+    "parameter": "CO",
+    "mean": 0.11742749999999999,
+    "std": 0.0290105
+  },
+  {
+    "year": "2023",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.0473625,
+    "std": 0.00597825
+  },
+  {
+    "year": "2023",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 3.39728,
+    "std": 3.228794
+  },
+  {
+    "year": "2023",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.3541575,
+    "std": 0.169534625
+  },
+  {
+    "year": "2023",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.045390611842105265,
+    "std": 0.012041072368421052
+  },
+  {
+    "year": "2023",
+    "metro_name": "Pittsburgh",
+    "parameter": "PM10",
+    "mean": 15.977273,
+    "std": 13.382934
+  },
+  {
+    "year": "2024",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 0.3547714090909091,
+    "std": 0.210426
+  },
+  {
+    "year": "2024",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.049718125,
+    "std": 0.014542285714285714
+  },
+  {
+    "year": "2024",
+    "metro_name": "LA",
+    "parameter": "PM10",
+    "mean": 22.5710408,
+    "std": 16.1828946
+  },
+  {
+    "year": "2024",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.23070716666666669,
+    "std": 0.09496899999999998
+  },
+  {
+    "year": "2024",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.04544711904761905,
+    "std": 0.010681333333333334
+  },
+  {
+    "year": "2024",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.30127766666666667,
+    "std": 0.15370799999999998
+  },
+  {
+    "year": "2024",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.04747775,
+    "std": 0.016790857142857142
+  },
+  {
+    "year": "2024",
+    "metro_name": "Frenso",
+    "parameter": "PM10",
+    "mean": 29.2903356,
+    "std": 22.7875162
+  },
+  {
+    "year": "2024",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 0.19891540000000002,
+    "std": 0.20501299999999997
+  },
+  {
+    "year": "2024",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.046586590909090904,
+    "std": 0.013510295454545455
+  },
+  {
+    "year": "2024",
+    "metro_name": "Salt_lake_city",
+    "parameter": "PM10",
+    "mean": 17.0717786,
+    "std": 10.854922
+  },
+  {
+    "year": "2024",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.34566549999999996,
+    "std": 0.18398383333333335
+  },
+  {
+    "year": "2024",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.040981726190476186,
+    "std": 0.014828523809523809
+  },
+  {
+    "year": "2024",
+    "metro_name": "Jackson",
+    "parameter": "CO",
+    "mean": 0.1194645,
+    "std": 0.0366465
+  },
+  {
+    "year": "2024",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.048715125,
+    "std": 0.00744975
+  },
+  {
+    "year": "2024",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 4.227744,
+    "std": 4.524274
+  },
+  {
+    "year": "2024",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.3290513,
+    "std": 0.15542609999999998
+  },
+  {
+    "year": "2024",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.04494029411764706,
+    "std": 0.011583367647058822
+  },
+  {
+    "year": "2024",
+    "metro_name": "Pittsburgh",
+    "parameter": "PM10",
+    "mean": 12.372549,
+    "std": 5.384101
+  },
+  {
+    "year": "2025",
+    "metro_name": "LA",
+    "parameter": "CO",
+    "mean": 0.3190624090909091,
+    "std": 0.22958845454545454
+  },
+  {
+    "year": "2025",
+    "metro_name": "LA",
+    "parameter": "Ozone",
+    "mean": 0.04844623214285714,
+    "std": 0.012460625000000001
+  },
+  {
+    "year": "2025",
+    "metro_name": "LA",
+    "parameter": "PM10",
+    "mean": 23.023792800000003,
+    "std": 21.0065858
+  },
+  {
+    "year": "2025",
+    "metro_name": "Chicago",
+    "parameter": "CO",
+    "mean": 0.25716825,
+    "std": 0.11122225
+  },
+  {
+    "year": "2025",
+    "metro_name": "Chicago",
+    "parameter": "Ozone",
+    "mean": 0.044492142857142855,
+    "std": 0.01163692857142857
+  },
+  {
+    "year": "2025",
+    "metro_name": "Chicago",
+    "parameter": "PM10",
+    "mean": 21.930367,
+    "std": 18.307281
+  },
+  {
+    "year": "2025",
+    "metro_name": "Frenso",
+    "parameter": "CO",
+    "mean": 0.26734783333333334,
+    "std": 0.14612033333333332
+  },
+  {
+    "year": "2025",
+    "metro_name": "Frenso",
+    "parameter": "Ozone",
+    "mean": 0.04536567857142857,
+    "std": 0.015809464285714284
+  },
+  {
+    "year": "2025",
+    "metro_name": "Frenso",
+    "parameter": "PM10",
+    "mean": 29.82773425,
+    "std": 19.34653675
+  },
+  {
+    "year": "2025",
+    "metro_name": "Salt_lake_city",
+    "parameter": "CO",
+    "mean": 0.18692519999999999,
+    "std": 0.1755486
+  },
+  {
+    "year": "2025",
+    "metro_name": "Salt_lake_city",
+    "parameter": "Ozone",
+    "mean": 0.04800358333333333,
+    "std": 0.011668729166666668
+  },
+  {
+    "year": "2025",
+    "metro_name": "Salt_lake_city",
+    "parameter": "PM10",
+    "mean": 20.79625175,
+    "std": 17.1748915
+  },
+  {
+    "year": "2025",
+    "metro_name": "Houston",
+    "parameter": "CO",
+    "mean": 0.2821943333333333,
+    "std": 0.13979433333333333
+  },
+  {
+    "year": "2025",
+    "metro_name": "Houston",
+    "parameter": "Ozone",
+    "mean": 0.03963495238095238,
+    "std": 0.014696261904761905
+  },
+  {
+    "year": "2025",
+    "metro_name": "Jackson",
+    "parameter": "CO",
+    "mean": 0.1026505,
+    "std": 0.0140385
+  },
+  {
+    "year": "2025",
+    "metro_name": "Jackson",
+    "parameter": "Ozone",
+    "mean": 0.0475365,
+    "std": 0.0059378750000000004
+  },
+  {
+    "year": "2025",
+    "metro_name": "Jackson",
+    "parameter": "PM10",
+    "mean": 4.689763,
+    "std": 4.828628
+  },
+  {
+    "year": "2025",
+    "metro_name": "Pittsburgh",
+    "parameter": "CO",
+    "mean": 0.3144486,
+    "std": 0.13912370000000002
+  },
+  {
+    "year": "2025",
+    "metro_name": "Pittsburgh",
+    "parameter": "Ozone",
+    "mean": 0.043345265625,
+    "std": 0.01082303125
+  },
+  {
+    "year": "2025",
+    "metro_name": "Pittsburgh",
+    "parameter": "PM10",
+    "mean": 12.55814,
+    "std": 6.772965
+  }
+]

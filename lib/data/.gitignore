@@ -1,0 +1,3 @@
+# to keep git repo small, I ignored all files, expect one to check as an example
+*.json
+!16980_2025.json
